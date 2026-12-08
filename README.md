@@ -9,7 +9,7 @@ A curated list of interview preparation resources, organized by role.  [Join our
 - [NeetCode 150](https://neetcode.io/roadmap): structured roadmap. Free tier; paid plans available
 - [Hello Interview](https://www.hellointerview.com/): system design and mock interviews. Free tier; paid plans
 - [ByteByteGo](https://bytebytego.com/): visual system design explanations. Free content; paid products
-- [AskedBefore](https://askedbefore.io/interview): company-specific questions and candidate experiences
+- [AskedBefore](https://askedbefore.io/interview): company-specific leaked interview questions and candidate experiences
 
 | [Latest jobs (last 24 hours)](https://askedbefore.io/jobs) | [Discord: interview questions and discussion](https://discord.com/invite/fRCWQRez2A) |
 |---|---|
