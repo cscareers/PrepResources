@@ -1,6 +1,6 @@
 # PrepResources
 
-A curated list of interview preparation resources, organized by role.
+A curated list of interview preparation resources, organized by role.  [Join our Discord!](https://discord.com/invite/fRCWQRez2A)
 
 ## Software Engineer
 
